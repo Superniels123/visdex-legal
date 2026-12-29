@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Birlikte çalıştığımız taraflar – VISDEX</title>
+<style>
+  :root { --green:#0F3D2E; --sage:#517C5A; --cream:#F5F0E6; --gold:#D4A24C; --ink:#1a1a1a; }
+  * { box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65; color:var(--ink); background:var(--cream); margin:0; padding:0; }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 24px 80px; }
+  h1 { color:var(--green); font-size:2rem; margin-bottom:4px; }
+  h2 { color:var(--green); font-size:1.25rem; margin-top:40px; border-bottom:2px solid var(--gold); padding-bottom:6px; }
+  h3 { color:var(--sage); font-size:1.05rem; margin-top:24px; }
+  .meta { color:var(--sage); font-size:.9rem; margin-bottom:32px; }
+  a { color:var(--sage); }
+  table { border-collapse:collapse; width:100%; margin:16px 0; font-size:.95rem; }
+  th,td { text-align:left; padding:8px 10px; border:1px solid #ddd; vertical-align:top; }
+  th { background:#ebe6da; color:var(--green); }
+  h3 + table th, p + table th { width:22%; }
+  .note { background:#fff; border-left:4px solid var(--gold); padding:12px 16px; margin:16px 0; border-radius:4px; }
+  footer { margin-top:48px; color:var(--sage); font-size:.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Birlikte çalıştığımız taraflar</h1>
+<p class="meta">Son güncelleme: 29 Aralık 2026</p>
+
+<!-- CONCEPT: haal dit blok en de noindex-regel weg bij het livezetten, na akkoord van Niels. -->
+<div class="note concept"><strong>Taslak.</strong> Bu çeviri henüz geçerli değildir; ana dili Türkçe olan birinin kontrolünü ve onayı beklemektedir.</div>
+
+<p>Burada VISDEX kullanıcılarının kişisel verilerini alan taraflar listelenir. Bir tarafın neden, hangi hukuki dayanakla ve hangi verileri aldığı <a href="https://visdex.nl/tr/gizlilik">gizlilik politikasında</a>, Amaç sütununun gönderme yaptığı blokta yazar. Bir <strong>veri işleyen</strong>, bizim adımıza, yalnızca bizim amacımız için ve bir veri işleme sözleşmesi temelinde çalışır. <strong>Bağımsız veri sorumlusu</strong> olan bir taraf, verilerle ne yapacağına kendi gizlilik politikasına göre kendisi karar verir.</p>
+<p>Bir taraf Avrupa Birliği dışındaysa son sütun güvenceyi gösterir: taraf katılıyorsa EU-US Data Privacy Framework (DPF), Avrupa Komisyonu'nun standart sözleşme maddeleri (SCC) veya Avrupa Komisyonu'nun ülkenin yeterli düzeyde koruma sağladığına ilişkin kararı (yeterlilik kararı).</p>
+
+<h2>Uygulama</h2>
+<table>
+<tr><th>Ad</th><th>Yer</th><th>Rol</th><th>Amaç</th><th>AB dışındaki güvence</th></tr>
+<tr><td>Supabase (Supabase Pte. Ltd.)</td><td>Singapur; veritabanı İrlanda'da</td><td>Veri işleyen</td><td>Veritabanımız, fotoğrafların saklanması, oturum açma ve uygulamanın sunucu işlevleri, bkz. 5</td><td>SCC</td></tr>
+<tr><td>Anthropic (Anthropic Ireland, Limited; processing by Anthropic, PBC)</td><td>Dublin, İrlanda (Anthropic, PBC: San Francisco, ABD)</td><td>Veri işleyen</td><td>Yapay zekâ özellikleri, çekiliş ve yarışma kontrolleri, av fotoğraflarının sahtelik kontrolleri ve müşteri hizmetlerindeki yapay zekâ, bkz. 3.16 ile 3.19 arası ve 3.27</td><td>SCC</td></tr>
+<tr><td>OpenWeather Ltd</td><td>Londra, Birleşik Krallık</td><td>Bağımsız veri sorumlusu</td><td>Güncel hava durumu ve tahmin, bkz. 3.6</td><td>Birleşik Krallık için yeterlilik kararı</td></tr>
+<tr><td>Open-Meteo (OpenMeteo GmbH)</td><td>Bürglen, İsviçre</td><td>Bağımsız veri sorumlusu</td><td>Geçmiş hava durumu, saatlik hava durumu ve vuruş şansı, bkz. 3.6</td><td>İsviçre için yeterlilik kararı</td></tr>
+<tr><td>Rijkswaterstaat</td><td>Utrecht</td><td>Bağımsız veri sorumlusu (açık veri)</td><td>Gelgit ve su durumu, bkz. 3.6</td><td>AB içinde</td></tr>
+<tr><td>Apple (Apple Distribution International Ltd; Apple Inc.)</td><td>Cork, İrlanda; Cupertino, ABD</td><td>Bağımsız veri sorumlusu</td><td>App Store ve satın almalar (bkz. 3.10), Apple ile oturum açma (bkz. 5), Apple Maps ve bir suyu bulma (bkz. 3.6 ve 3.7), iPhone'da anlık bildirimler (bkz. 3.11); yalnızca onayla iPhone'daki reklam belirteci ve herkes için iPhone'da Apple'ın toplu yöntemi (SKAdNetwork), bkz. 3.24</td><td>SCC</td></tr>
+<tr><td>Google (Google Ireland Ltd; Google LLC)</td><td>Dublin, İrlanda; Mountain View, ABD</td><td>Google Play, oturum açma, Haritalar ve bir suyu bulma için bağımsız veri sorumlusu; anlık bildirimler ve test grubu için veri işleyen</td><td>Google Play ve satın almalar (bkz. 3.10), Google ile oturum açma (bkz. 5), Google Maps ve bir suyu bulma (bkz. 3.6 ve 3.7), Android'de anlık bildirimler (bkz. 3.11)</td><td>DPF</td></tr>
+<tr><td>Expo (650 Industries, Inc.)</td><td>Burlingame (Kaliforniya), ABD</td><td>Veri işleyen</td><td>Anlık bildirimlerin iletilmesi ve uygulama güncellemelerinin sunulması, bkz. 3.11</td><td>DPF ve SCC</td></tr>
+<tr><td>RevenueCat, Inc.</td><td>Brandon (Florida), ABD</td><td>Veri işleyen</td><td>VISDEX Pro abonelik yönetimi, bkz. 3.10; yalnızca onayla iPhone'da Apple'ın belirteci de, bkz. 3.24</td><td>SCC</td></tr>
+<tr><td>komoot GmbH (Photon)</td><td>Schönefeld, Almanya</td><td>Bağımsız veri sorumlusu</td><td>Yer, sokak veya su arama, bkz. 3.7</td><td>AB içinde</td></tr>
+<tr><td>Brevo (Sendinblue SAS)</td><td>Paris, Fransa</td><td>Veri işleyen</td><td>Hesabına ait e-postalar, bkz. 3.13</td><td>AB içinde</td></tr>
+<tr><td>Resend (Plus Five Five, Inc.)</td><td>San Francisco, ABD</td><td>Veri işleyen</td><td>Aylık e-posta ve ortaklık başvurusunun onayı, bkz. 3.13; balık turu talebi e-postası, bkz. 3.26</td><td>DPF ve SCC</td></tr>
+<tr><td>Intuit Mailchimp (The Rocket Science Group LLC)</td><td>Atlanta, ABD</td><td>Veri işleyen</td><td>Pazarlama e-postaları, bkz. 3.14</td><td>DPF ve SCC</td></tr>
+<tr><td>MailerLite Limited</td><td>Dublin, İrlanda</td><td>Veri işleyen</td><td>Eski bir bekleme listesi; artık yalnızca hesabını sildiğinde seni oradan çıkarmak için kullanırız, bkz. 8</td><td>AB içinde</td></tr>
+<tr><td>AppsFlyer Ltd.</td><td>Herzliya, İsrail</td><td>Veri işleyen</td><td>Reklam ölçümü, yalnızca onayınla; iPhone'da ayrıca herkes için Apple'ın anonim raporları, bkz. 3.24</td><td>İsrail için yeterlilik kararı ve SCC</td></tr>
+<tr><td>TikTok (TikTok Technology Limited)</td><td>Dublin, İrlanda</td><td>Ortak veri sorumlusu (toplama ve iletme), sonrasında bağımsız veri sorumlusu</td><td>Reklam ölçümü, yalnızca onayınla; iPhone'da ayrıca herkes için Apple'ın anonim raporları, bkz. 3.24</td><td>AB içinde (İrlanda)</td></tr>
+<tr><td>Meta (Meta Platforms Ireland Ltd)</td><td>Dublin, İrlanda</td><td>Ortak veri sorumlusu (toplama ve iletme), sonrasında bağımsız veri sorumlusu</td><td>Reklam ölçümü: uygulamanın eski sürümlerinde (1.0.22'den önce) ve 1.0.26'dan itibaren orada reklam verdiğimizde yalnızca onayınla; iPhone'da ayrıca herkes için Apple'ın anonim raporları, bkz. 3.24</td><td>DPF</td></tr>
+<tr><td>Metricool (Metricool Software S.L.)</td><td>Madrid, İspanya</td><td>Veri işleyen</td><td>Sosyal medya gönderilerimizin planlanması, bkz. 3.20</td><td>AB içinde</td></tr>
+<tr><td>Instagram (Meta Platforms Ireland Ltd)</td><td>Dublin, İrlanda</td><td>Bağımsız veri sorumlusu</td><td>Sosyal medya gönderilerimiz (bkz. 3.20) ve Instagram Stories'te paylaşım (bkz. 3.3)</td><td>DPF</td></tr>
+<tr><td>WhatsApp Ireland Ltd</td><td>Dublin, İrlanda</td><td>Bağımsız veri sorumlusu</td><td>O numara var olduğu sürece WhatsApp üzerinden iletişim, bkz. 3.19</td><td>DPF</td></tr>
+<tr><td>Wesdijk Hengelsport</td><td>Barendrecht</td><td>Bağımsız veri sorumlusu</td><td>Çekilişlerde kampanya ortağı, bkz. 3.15</td><td>AB içinde</td></tr>
+<tr><td>Jaaps Vistrips V.O.F.</td><td>Bilthoven</td><td>Bağımsız veri sorumlusu</td><td>Uygulamada kendin talep ettiğin balık turu, bkz. 3.26</td><td>AB içinde</td></tr>
+</table>
+
+<h2>visdex.nl web sitesi</h2>
+<table>
+<tr><th>Ad</th><th>Yer</th><th>Rol</th><th>Amaç</th><th>AB dışındaki güvence</th></tr>
+<tr><td>Vercel Inc.</td><td>Covina (Kaliforniya), ABD</td><td>Veri işleyen</td><td>visdex.nl'nin barındırılması ve ziyaretlerin sayılması, bkz. 3.23</td><td>DPF ve SCC</td></tr>
+<tr><td>Cloudflare, Inc. (Turnstile)</td><td>San Francisco, ABD</td><td>Veri işleyen</td><td>visdex.nl'de kaydolurken bot kontrolü, bkz. 3.23</td><td>DPF ve SCC</td></tr>
+<tr><td>Cal.com, Inc.</td><td>San Francisco, ABD</td><td>Veri işleyen</td><td>Ortaklık için randevu alma, bkz. 3.23</td><td>DPF</td></tr>
+<tr><td>Supabase (Supabase Pte. Ltd.)</td><td>Singapur; veritabanı İrlanda'da</td><td>Veri işleyen</td><td>visdex.nl'deki kayıtların saklanması, bkz. 3.23</td><td>SCC</td></tr>
+<tr><td>Intuit Mailchimp (The Rocket Science Group LLC)</td><td>Atlanta, ABD</td><td>Veri işleyen</td><td>Bekleme listesi ve Android testi, bkz. 3.23</td><td>DPF ve SCC</td></tr>
+<tr><td>Google (Google Ireland Ltd; Google LLC)</td><td>Dublin, İrlanda; Mountain View, ABD</td><td>Veri işleyen</td><td>Android sürümü için test grubu, bkz. 3.23</td><td>DPF</td></tr>
+</table>
+
+<p>DPF durumu dataprivacyframework.gov listesinden kontrol edildi (16 Kasım 2026).</p>
+<p>Bu liste hakkında soruların mı var? <a href="mailto:info@visdex.nl">info@visdex.nl</a> adresine yaz.</p>
+
+<footer>
+VISDEX · KvK 86629409 · info@visdex.nl
+</footer>
+
+</div>
+</body>
+</html>
